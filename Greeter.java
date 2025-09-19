@@ -5,7 +5,7 @@ public class Greeter {
 
   private Locale locale;
   private String name;
-
+  private String name;
   public Greeter(String language, String country, String name) {
     locale = new Locale(language, country);
     this.name = name;
@@ -17,6 +17,7 @@ public class Greeter {
   }
 
   public static void main(String[] args) {
+
     String language = args[0];
     String country = args[1];
     String name = args[2];
